@@ -1,0 +1,46 @@
+# Python Dependencies
+# Core dependencies for the Hybrid Analytics Solution
+
+# AWS SDK
+boto3>=1.28.0
+botocore>=1.31.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0
+
+# Database
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+
+# Data Generation
+faker>=18.0.0
+
+# Configuration
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Logging
+python-json-logger>=2.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+moto>=4.1.0
+
+# Code Quality
+black>=23.0.0
+flake8>=6.0.0
+pylint>=2.17.0
+mypy>=1.4.0
+
+# Documentation
+sphinx>=7.0.0
+sphinx-rtd-theme>=1.2.0
+
+# Utilities
+tqdm>=4.65.0
+click>=8.1.0
+requests>=2.31.0
